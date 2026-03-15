@@ -24,6 +24,7 @@ Building mobile applications and exploring modern Android technologies.
 <a href="https://github.com/aakashify">GitHub</a> •
 <a href="https://linkedin.com/in/aksh.dpk5">LinkedIn</a> •
 <a href="https://aakashdeepak.com">Website</a>
+<a href="https://aakashify.github.io/portfolio">Portfolio</a>
 </p>
 
 ---
